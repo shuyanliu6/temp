@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MBTI 结果</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+        "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      background: #f7f2e8;
+      color: #171717;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      padding: 32px 20px;
+      background:
+        radial-gradient(circle at 18% 22%, rgba(33, 128, 126, 0.2), transparent 28%),
+        radial-gradient(circle at 82% 78%, rgba(238, 102, 70, 0.2), transparent 30%),
+        #f7f2e8;
+    }
+
+    main {
+      width: min(100%, 560px);
+      text-align: center;
+    }
+
+    .label {
+      margin: 0 0 18px;
+      color: #5f5a51;
+      font-size: 16px;
+      line-height: 1.5;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(56px, 18vw, 128px);
+      line-height: 1;
+      letter-spacing: 0;
+      color: #171717;
+    }
+
+    .result {
+      margin-top: 24px;
+      font-size: clamp(28px, 8vw, 52px);
+      font-weight: 800;
+      line-height: 1.18;
+      letter-spacing: 0;
+      color: #1f6f6c;
+      overflow-wrap: anywhere;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="label">你的mbti是：</p>
+    <h1>SB</h1>
+    <div class="result">你的mbti是：SB</div>
+  </main>
+</body>
+</html>
